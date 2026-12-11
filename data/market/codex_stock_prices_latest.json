@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:35:30+00:00",
+  "generatedAt": "2026-12-11T04:32:28+00:00",
   "tradeDate": "2026-12-10",
   "markets": {
     "TWSE": {
@@ -10,8 +10,8 @@
       "recordCount": 1399,
       "attemptCount": 1,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2026-12-11T00:35:30+00:00",
-      "lastSuccessAt": "2026-12-11T00:35:30+00:00",
+      "lastAttemptAt": "2026-12-11T04:32:28+00:00",
+      "lastSuccessAt": "2026-12-11T04:32:28+00:00",
       "error": null
     },
     "TPEx": {
@@ -22,8 +22,8 @@
       "recordCount": 1023,
       "attemptCount": 1,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2026-12-11T00:35:30+00:00",
-      "lastSuccessAt": "2026-12-11T00:35:30+00:00",
+      "lastAttemptAt": "2026-12-11T04:32:28+00:00",
+      "lastSuccessAt": "2026-12-11T04:32:28+00:00",
       "error": null
     },
     "ESB": {
@@ -32,23 +32,23 @@
       "dataStatus": "fresh",
       "tradeDate": "2026-12-10",
       "recordCount": 380,
-      "attemptCount": 1,
+      "attemptCount": 2,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2026-12-11T00:35:30+00:00",
-      "lastSuccessAt": "2026-12-11T00:35:30+00:00",
+      "lastAttemptAt": "2026-12-11T04:32:28+00:00",
+      "lastSuccessAt": "2026-12-11T04:32:28+00:00",
       "error": null
     },
     "CB": {
-      "status": "stale",
-      "fetchStatus": "failed",
+      "status": "success",
+      "fetchStatus": "success",
       "dataStatus": "fresh",
       "tradeDate": "2026-12-10",
       "recordCount": 388,
       "attemptCount": 1,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2026-12-11T00:35:30+00:00",
-      "lastSuccessAt": "2026-12-11T00:35:30+00:00",
-      "error": "1 檔行情請求失敗：45031"
+      "lastAttemptAt": "2026-12-11T04:32:28+00:00",
+      "lastSuccessAt": "2026-12-11T04:32:28+00:00",
+      "error": null
     }
   },
   "symbols": {
@@ -41752,11 +41752,11 @@
       "open": 95.5,
       "high": 95.5,
       "low": 95.5,
-      "volume": 2,
-      "value": 191000,
-      "tradeDate": "2026-12-09",
+      "volume": 14,
+      "value": 1337000,
+      "tradeDate": "2026-12-10",
       "source": "TPEx-CB",
-      "status": "previous"
+      "status": "fresh"
     },
     "45102": {
       "symbol": "45102",
@@ -44713,10 +44713,5 @@
       "status": "fresh"
     }
   },
-  "errors": [
-    {
-      "market": "CB",
-      "message": "1 檔行情請求失敗：45031"
-    }
-  ]
+  "errors": []
 }
