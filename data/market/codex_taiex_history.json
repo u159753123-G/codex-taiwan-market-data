@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T16:55:04+00:00",
+  "generatedAt": "2026-12-21T17:10:38+00:00",
   "ticker": "IX0001",
   "name": "發行量加權股價指數",
   "source": "TWSE",
-  "status": "fresh",
+  "status": "stale",
   "latest": {
     "date": "2026-12-18",
     "open": 39030.44,
@@ -1637,5 +1637,7 @@
       "close": 38437.38
     }
   ],
-  "errors": []
+  "errors": [
+    "2026-12: The read operation timed out"
+  ]
 }
