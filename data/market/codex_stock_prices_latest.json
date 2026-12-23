@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:08:58+00:00",
+  "generatedAt": "2026-12-23T18:00:59+00:00",
   "tradeDate": "2026-12-23",
   "markets": {
     "TWSE": {
@@ -10,8 +10,8 @@
       "recordCount": 1406,
       "attemptCount": 1,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2026-12-23T15:08:58+00:00",
-      "lastSuccessAt": "2026-12-23T15:08:58+00:00",
+      "lastAttemptAt": "2026-12-23T18:00:59+00:00",
+      "lastSuccessAt": "2026-12-23T18:00:59+00:00",
       "error": null
     },
     "TPEx": {
@@ -20,10 +20,10 @@
       "dataStatus": "fresh",
       "tradeDate": "2026-12-23",
       "recordCount": 1024,
-      "attemptCount": 2,
+      "attemptCount": 1,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2026-12-23T15:08:58+00:00",
-      "lastSuccessAt": "2026-12-23T15:08:58+00:00",
+      "lastAttemptAt": "2026-12-23T18:00:59+00:00",
+      "lastSuccessAt": "2026-12-23T18:00:59+00:00",
       "error": null
     },
     "ESB": {
@@ -34,8 +34,8 @@
       "recordCount": 375,
       "attemptCount": 1,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2026-12-23T15:08:58+00:00",
-      "lastSuccessAt": "2026-12-23T15:08:58+00:00",
+      "lastAttemptAt": "2026-12-23T18:00:59+00:00",
+      "lastSuccessAt": "2026-12-23T18:00:59+00:00",
       "error": null
     },
     "CB": {
@@ -46,8 +46,8 @@
       "recordCount": 383,
       "attemptCount": 1,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2026-12-23T15:08:58+00:00",
-      "lastSuccessAt": "2026-12-23T15:08:58+00:00",
+      "lastAttemptAt": "2026-12-23T18:00:59+00:00",
+      "lastSuccessAt": "2026-12-23T18:00:59+00:00",
       "error": null
     }
   },
