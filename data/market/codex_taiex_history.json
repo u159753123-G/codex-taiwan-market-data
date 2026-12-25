@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T17:55:32+00:00",
+  "generatedAt": "2026-12-25T15:11:24+00:00",
   "ticker": "IX0001",
   "name": "發行量加權股價指數",
   "source": "TWSE",
-  "status": "stale",
+  "status": "fresh",
   "latest": {
-    "date": "2026-12-23",
-    "open": 38658.49,
-    "high": 38658.49,
-    "low": 37263.14,
-    "close": 37271.13
+    "date": "2026-12-24",
+    "open": 37460.48,
+    "high": 38215.63,
+    "low": 37460.48,
+    "close": 38040.02
   },
   "prices": [
     {
@@ -1656,9 +1656,14 @@
       "high": 38658.49,
       "low": 37263.14,
       "close": 37271.13
+    },
+    {
+      "date": "2026-12-24",
+      "open": 37460.48,
+      "high": 38215.63,
+      "low": 37460.48,
+      "close": 38040.02
     }
   ],
-  "errors": [
-    "2026-12: The read operation timed out"
-  ]
+  "errors": []
 }
