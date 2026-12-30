@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:31:03+00:00",
+  "generatedAt": "2026-12-30T18:36:26+00:00",
   "tradeDate": "2026-12-30",
   "markets": {
     "TWSE": {
@@ -10,8 +10,8 @@
       "recordCount": 1406,
       "attemptCount": 1,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2026-12-30T15:31:03+00:00",
-      "lastSuccessAt": "2026-12-30T15:31:03+00:00",
+      "lastAttemptAt": "2026-12-30T18:36:26+00:00",
+      "lastSuccessAt": "2026-12-30T18:36:26+00:00",
       "error": null
     },
     "TPEx": {
@@ -22,8 +22,8 @@
       "recordCount": 1028,
       "attemptCount": 1,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2026-12-30T15:31:03+00:00",
-      "lastSuccessAt": "2026-12-30T15:31:03+00:00",
+      "lastAttemptAt": "2026-12-30T18:36:26+00:00",
+      "lastSuccessAt": "2026-12-30T18:36:26+00:00",
       "error": null
     },
     "ESB": {
@@ -34,21 +34,21 @@
       "recordCount": 374,
       "attemptCount": 1,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2026-12-30T15:31:03+00:00",
-      "lastSuccessAt": "2026-12-30T15:31:03+00:00",
+      "lastAttemptAt": "2026-12-30T18:36:26+00:00",
+      "lastSuccessAt": "2026-12-30T18:36:26+00:00",
       "error": null
     },
     "CB": {
-      "status": "stale",
-      "fetchStatus": "failed",
+      "status": "success",
+      "fetchStatus": "success",
       "dataStatus": "fresh",
       "tradeDate": "2026-12-30",
       "recordCount": 381,
       "attemptCount": 1,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2026-12-30T15:31:03+00:00",
-      "lastSuccessAt": "2026-12-30T15:31:03+00:00",
-      "error": "1 檔行情請求失敗：76101"
+      "lastAttemptAt": "2026-12-30T18:36:26+00:00",
+      "lastSuccessAt": "2026-12-30T18:36:26+00:00",
+      "error": null
     }
   },
   "symbols": {
@@ -43842,7 +43842,7 @@
       "value": 383600,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "previous"
+      "status": "fresh"
     },
     "76311": {
       "symbol": "76311",
@@ -44699,10 +44699,5 @@
       "status": "fresh"
     }
   },
-  "errors": [
-    {
-      "market": "CB",
-      "message": "1 檔行情請求失敗：76101"
-    }
-  ]
+  "errors": []
 }
