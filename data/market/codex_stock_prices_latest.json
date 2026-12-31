@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:41:47+00:00",
+  "generatedAt": "2026-12-31T18:54:45+00:00",
   "tradeDate": "2026-12-31",
   "markets": {
     "TWSE": {
@@ -10,8 +10,8 @@
       "recordCount": 1406,
       "attemptCount": 1,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2026-12-31T15:41:47+00:00",
-      "lastSuccessAt": "2026-12-31T15:41:47+00:00",
+      "lastAttemptAt": "2026-12-31T18:54:45+00:00",
+      "lastSuccessAt": "2026-12-31T18:54:45+00:00",
       "error": null
     },
     "TPEx": {
@@ -22,8 +22,8 @@
       "recordCount": 1028,
       "attemptCount": 1,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2026-12-31T15:41:47+00:00",
-      "lastSuccessAt": "2026-12-31T15:41:47+00:00",
+      "lastAttemptAt": "2026-12-31T18:54:45+00:00",
+      "lastSuccessAt": "2026-12-31T18:54:45+00:00",
       "error": null
     },
     "ESB": {
@@ -32,10 +32,10 @@
       "dataStatus": "fresh",
       "tradeDate": "2026-12-31",
       "recordCount": 374,
-      "attemptCount": 2,
+      "attemptCount": 1,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2026-12-31T15:41:47+00:00",
-      "lastSuccessAt": "2026-12-31T15:41:47+00:00",
+      "lastAttemptAt": "2026-12-31T18:54:45+00:00",
+      "lastSuccessAt": "2026-12-31T18:54:45+00:00",
       "error": null
     },
     "CB": {
@@ -46,8 +46,8 @@
       "recordCount": 380,
       "attemptCount": 1,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2026-12-31T15:41:47+00:00",
-      "lastSuccessAt": "2026-12-31T15:41:47+00:00",
+      "lastAttemptAt": "2026-12-31T18:54:45+00:00",
+      "lastSuccessAt": "2026-12-31T18:54:45+00:00",
       "error": null
     }
   },
@@ -39376,7 +39376,7 @@
       "value": 103000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "12561": {
       "symbol": "12561",
@@ -39390,7 +39390,7 @@
       "value": 501000,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "12951": {
       "symbol": "12951",
@@ -39404,7 +39404,7 @@
       "value": 181000,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "13166": {
       "symbol": "13166",
@@ -39418,7 +39418,7 @@
       "value": 1908550,
       "tradeDate": "2026-12-14",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "13382": {
       "symbol": "13382",
@@ -39446,7 +39446,7 @@
       "value": 307350,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "140202": {
       "symbol": "140202",
@@ -39460,7 +39460,7 @@
       "value": 98400,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "14363": {
       "symbol": "14363",
@@ -39488,7 +39488,7 @@
       "value": 1718950,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "14381": {
       "symbol": "14381",
@@ -39516,7 +39516,7 @@
       "value": 9884750,
       "tradeDate": "2026-12-18",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "14722": {
       "symbol": "14722",
@@ -39544,7 +39544,7 @@
       "value": 100500,
       "tradeDate": "2026-12-18",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "14743": {
       "symbol": "14743",
@@ -39558,7 +39558,7 @@
       "value": 94000,
       "tradeDate": "2026-12-28",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "15142": {
       "symbol": "15142",
@@ -39572,7 +39572,7 @@
       "value": 103000,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "15364": {
       "symbol": "15364",
@@ -39586,7 +39586,7 @@
       "value": 392000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "15602": {
       "symbol": "15602",
@@ -39600,7 +39600,7 @@
       "value": 4517500,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "15697": {
       "symbol": "15697",
@@ -39614,7 +39614,7 @@
       "value": 2613250,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "15952": {
       "symbol": "15952",
@@ -39628,7 +39628,7 @@
       "value": 1368000,
       "tradeDate": "2026-12-15",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "15984": {
       "symbol": "15984",
@@ -39642,7 +39642,7 @@
       "value": 401600,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "16095": {
       "symbol": "16095",
@@ -39656,7 +39656,7 @@
       "value": 98000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "16231": {
       "symbol": "16231",
@@ -39670,7 +39670,7 @@
       "value": 4486400,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "17172": {
       "symbol": "17172",
@@ -39684,7 +39684,7 @@
       "value": 1836000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "17272": {
       "symbol": "17272",
@@ -39698,7 +39698,7 @@
       "value": 265750,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "17813": {
       "symbol": "17813",
@@ -39740,7 +39740,7 @@
       "value": 831200,
       "tradeDate": "2026-12-18",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "22013": {
       "symbol": "22013",
@@ -39768,7 +39768,7 @@
       "value": 3836750,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "22283": {
       "symbol": "22283",
@@ -39782,7 +39782,7 @@
       "value": 107800,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "22331": {
       "symbol": "22331",
@@ -39796,7 +39796,7 @@
       "value": 195800,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "22363": {
       "symbol": "22363",
@@ -39810,7 +39810,7 @@
       "value": 175100,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "22471": {
       "symbol": "22471",
@@ -39824,7 +39824,7 @@
       "value": 1593000,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "22472": {
       "symbol": "22472",
@@ -39838,7 +39838,7 @@
       "value": 102000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "23031": {
       "symbol": "23031",
@@ -39852,7 +39852,7 @@
       "value": 34556700,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "23032": {
       "symbol": "23032",
@@ -39866,7 +39866,7 @@
       "value": 28571600,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "23161": {
       "symbol": "23161",
@@ -39880,7 +39880,7 @@
       "value": 11779750,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "23291": {
       "symbol": "23291",
@@ -39894,7 +39894,7 @@
       "value": 2925000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "23444": {
       "symbol": "23444",
@@ -39908,7 +39908,7 @@
       "value": 329760750,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "23445": {
       "symbol": "23445",
@@ -39922,7 +39922,7 @@
       "value": 4359450,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "23511": {
       "symbol": "23511",
@@ -39950,7 +39950,7 @@
       "value": 2178400,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "23742": {
       "symbol": "23742",
@@ -39964,7 +39964,7 @@
       "value": 103000,
       "tradeDate": "2026-12-14",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "24023": {
       "symbol": "24023",
@@ -39978,7 +39978,7 @@
       "value": 431750,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "24271": {
       "symbol": "24271",
@@ -39992,7 +39992,7 @@
       "value": 303650,
       "tradeDate": "2026-12-08",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "24394": {
       "symbol": "24394",
@@ -40006,7 +40006,7 @@
       "value": 15338400,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "24395": {
       "symbol": "24395",
@@ -40020,7 +40020,7 @@
       "value": 102950,
       "tradeDate": "2026-12-07",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "24423": {
       "symbol": "24423",
@@ -40034,7 +40034,7 @@
       "value": 95100,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "24424": {
       "symbol": "24424",
@@ -40048,7 +40048,7 @@
       "value": 500400,
       "tradeDate": "2026-12-21",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "24643": {
       "symbol": "24643",
@@ -40062,7 +40062,7 @@
       "value": 6091850,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "24672": {
       "symbol": "24672",
@@ -40076,7 +40076,7 @@
       "value": 984000,
       "tradeDate": "2026-12-21",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "24673": {
       "symbol": "24673",
@@ -40090,7 +40090,7 @@
       "value": 255000,
       "tradeDate": "2026-12-09",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "24762": {
       "symbol": "24762",
@@ -40104,7 +40104,7 @@
       "value": 21819750,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "24867": {
       "symbol": "24867",
@@ -40118,7 +40118,7 @@
       "value": 570900,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "24922": {
       "symbol": "24922",
@@ -40132,7 +40132,7 @@
       "value": 5554050,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "25283": {
       "symbol": "25283",
@@ -40146,7 +40146,7 @@
       "value": 2525200,
       "tradeDate": "2026-12-18",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "25284": {
       "symbol": "25284",
@@ -40160,7 +40160,7 @@
       "value": 93800,
       "tradeDate": "2026-12-18",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "25303": {
       "symbol": "25303",
@@ -40174,7 +40174,7 @@
       "value": 193800,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "25304": {
       "symbol": "25304",
@@ -40188,7 +40188,7 @@
       "value": 3100900,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "25305": {
       "symbol": "25305",
@@ -40202,7 +40202,7 @@
       "value": 92800,
       "tradeDate": "2026-12-24",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "25483": {
       "symbol": "25483",
@@ -40216,7 +40216,7 @@
       "value": 8997150,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "25484": {
       "symbol": "25484",
@@ -40230,7 +40230,7 @@
       "value": 103450,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "26417": {
       "symbol": "26417",
@@ -40258,7 +40258,7 @@
       "value": 4558500,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "26461": {
       "symbol": "26461",
@@ -40272,7 +40272,7 @@
       "value": 92150,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "26462": {
       "symbol": "26462",
@@ -40286,7 +40286,7 @@
       "value": 1928500,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "27271": {
       "symbol": "27271",
@@ -40300,7 +40300,7 @@
       "value": 107500,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "27323": {
       "symbol": "27323",
@@ -40342,7 +40342,7 @@
       "value": 100000,
       "tradeDate": "2026-12-10",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "27451": {
       "symbol": "27451",
@@ -40370,7 +40370,7 @@
       "value": 408000,
       "tradeDate": "2026-12-21",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "27532": {
       "symbol": "27532",
@@ -40384,7 +40384,7 @@
       "value": 104450,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "27561": {
       "symbol": "27561",
@@ -40426,7 +40426,7 @@
       "value": 1309100,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "30112": {
       "symbol": "30112",
@@ -40440,7 +40440,7 @@
       "value": 1962000,
       "tradeDate": "2026-12-23",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "30134": {
       "symbol": "30134",
@@ -40454,7 +40454,7 @@
       "value": 104000,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "30165": {
       "symbol": "30165",
@@ -40468,7 +40468,7 @@
       "value": 291500,
       "tradeDate": "2026-12-01",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "30166": {
       "symbol": "30166",
@@ -40482,7 +40482,7 @@
       "value": 107500,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "30285": {
       "symbol": "30285",
@@ -40496,7 +40496,7 @@
       "value": 475000,
       "tradeDate": "2026-12-17",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "30286": {
       "symbol": "30286",
@@ -40510,7 +40510,7 @@
       "value": 4131050,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "30321": {
       "symbol": "30321",
@@ -40524,7 +40524,7 @@
       "value": 951300,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "30322": {
       "symbol": "30322",
@@ -40538,7 +40538,7 @@
       "value": 1051150,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "30336": {
       "symbol": "30336",
@@ -40566,7 +40566,7 @@
       "value": 3756700,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "30338": {
       "symbol": "30338",
@@ -40580,7 +40580,7 @@
       "value": 46734000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "30371": {
       "symbol": "30371",
@@ -40594,7 +40594,7 @@
       "value": 1009000,
       "tradeDate": "2026-12-24",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "30401": {
       "symbol": "30401",
@@ -40608,7 +40608,7 @@
       "value": 690900,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "30454": {
       "symbol": "30454",
@@ -40622,7 +40622,7 @@
       "value": 572400,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "30455": {
       "symbol": "30455",
@@ -40636,7 +40636,7 @@
       "value": 728850,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "30811": {
       "symbol": "30811",
@@ -40650,7 +40650,7 @@
       "value": 3125900,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "30812": {
       "symbol": "30812",
@@ -40664,7 +40664,7 @@
       "value": 4955150,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "30954": {
       "symbol": "30954",
@@ -40692,7 +40692,7 @@
       "value": 197600,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "31352": {
       "symbol": "31352",
@@ -40706,7 +40706,7 @@
       "value": 1758350,
       "tradeDate": "2026-12-28",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "31413": {
       "symbol": "31413",
@@ -40720,7 +40720,7 @@
       "value": 1468000,
       "tradeDate": "2026-12-04",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "31414": {
       "symbol": "31414",
@@ -40734,7 +40734,7 @@
       "value": 3302700,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "31415": {
       "symbol": "31415",
@@ -40748,7 +40748,7 @@
       "value": 3430500,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "31471": {
       "symbol": "31471",
@@ -40762,7 +40762,7 @@
       "value": 153121300,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "31494": {
       "symbol": "31494",
@@ -40776,7 +40776,7 @@
       "value": 225900,
       "tradeDate": "2026-12-18",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "31882": {
       "symbol": "31882",
@@ -40790,7 +40790,7 @@
       "value": 691300,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "32071": {
       "symbol": "32071",
@@ -40804,7 +40804,7 @@
       "value": 1179600,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "32191": {
       "symbol": "32191",
@@ -40818,7 +40818,7 @@
       "value": 2092500,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "32571": {
       "symbol": "32571",
@@ -40832,7 +40832,7 @@
       "value": 967000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "32609": {
       "symbol": "32609",
@@ -40846,7 +40846,7 @@
       "value": 102300,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "32723": {
       "symbol": "32723",
@@ -40860,7 +40860,7 @@
       "value": 1587050,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "32843": {
       "symbol": "32843",
@@ -40888,7 +40888,7 @@
       "value": 11049750,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "32943": {
       "symbol": "32943",
@@ -40916,7 +40916,7 @@
       "value": 500000,
       "tradeDate": "2026-12-21",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "33121": {
       "symbol": "33121",
@@ -40930,7 +40930,7 @@
       "value": 291900,
       "tradeDate": "2026-12-28",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "33133": {
       "symbol": "33133",
@@ -40944,7 +40944,7 @@
       "value": 100100,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "33225": {
       "symbol": "33225",
@@ -40972,7 +40972,7 @@
       "value": 248500,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "33246": {
       "symbol": "33246",
@@ -40986,7 +40986,7 @@
       "value": 3427000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "33247": {
       "symbol": "33247",
@@ -41000,7 +41000,7 @@
       "value": 566550,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "33395": {
       "symbol": "33395",
@@ -41014,7 +41014,7 @@
       "value": 1000000,
       "tradeDate": "2026-12-07",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "33466": {
       "symbol": "33466",
@@ -41042,7 +41042,7 @@
       "value": 208000,
       "tradeDate": "2026-12-04",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "33763": {
       "symbol": "33763",
@@ -41056,7 +41056,7 @@
       "value": 199000,
       "tradeDate": "2026-12-21",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "33902": {
       "symbol": "33902",
@@ -41070,7 +41070,7 @@
       "value": 111000,
       "tradeDate": "2026-12-07",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "34163": {
       "symbol": "34163",
@@ -41084,7 +41084,7 @@
       "value": 5599600,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "34793": {
       "symbol": "34793",
@@ -41098,7 +41098,7 @@
       "value": 34990700,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "34834": {
       "symbol": "34834",
@@ -41112,7 +41112,7 @@
       "value": 1734000,
       "tradeDate": "2026-12-09",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "34843": {
       "symbol": "34843",
@@ -41126,7 +41126,7 @@
       "value": 115200,
       "tradeDate": "2026-12-14",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "34913": {
       "symbol": "34913",
@@ -41140,7 +41140,7 @@
       "value": 1509050,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "35122": {
       "symbol": "35122",
@@ -41154,7 +41154,7 @@
       "value": 199600,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "35161": {
       "symbol": "35161",
@@ -41168,7 +41168,7 @@
       "value": 105000,
       "tradeDate": "2026-12-11",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "35181": {
       "symbol": "35181",
@@ -41182,7 +41182,7 @@
       "value": 318000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "35265": {
       "symbol": "35265",
@@ -41196,7 +41196,7 @@
       "value": 5962500,
       "tradeDate": "2026-12-18",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "35266": {
       "symbol": "35266",
@@ -41210,7 +41210,7 @@
       "value": 4161500,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "35267": {
       "symbol": "35267",
@@ -41224,7 +41224,7 @@
       "value": 223950,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "35431": {
       "symbol": "35431",
@@ -41238,7 +41238,7 @@
       "value": 2300000,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "35482": {
       "symbol": "35482",
@@ -41252,7 +41252,7 @@
       "value": 99900,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "35483": {
       "symbol": "35483",
@@ -41266,7 +41266,7 @@
       "value": 101000,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "35513": {
       "symbol": "35513",
@@ -41280,7 +41280,7 @@
       "value": 224000,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "35642": {
       "symbol": "35642",
@@ -41294,7 +41294,7 @@
       "value": 104000,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "35833": {
       "symbol": "35833",
@@ -41308,7 +41308,7 @@
       "value": 99900,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "35834": {
       "symbol": "35834",
@@ -41322,7 +41322,7 @@
       "value": 1475500,
       "tradeDate": "2026-12-28",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "35872": {
       "symbol": "35872",
@@ -41336,7 +41336,7 @@
       "value": 109900,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "35914": {
       "symbol": "35914",
@@ -41364,7 +41364,7 @@
       "value": 274050,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "36053": {
       "symbol": "36053",
@@ -41392,7 +41392,7 @@
       "value": 372850,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "36173": {
       "symbol": "36173",
@@ -41406,7 +41406,7 @@
       "value": 787100,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "36805": {
       "symbol": "36805",
@@ -41420,7 +41420,7 @@
       "value": 9017300,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "36806": {
       "symbol": "36806",
@@ -41434,7 +41434,7 @@
       "value": 671800,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "36841": {
       "symbol": "36841",
@@ -41448,7 +41448,7 @@
       "value": 110500,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "36872": {
       "symbol": "36872",
@@ -41462,7 +41462,7 @@
       "value": 2105400,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "36873": {
       "symbol": "36873",
@@ -41476,7 +41476,7 @@
       "value": 475500,
       "tradeDate": "2026-12-22",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "36913": {
       "symbol": "36913",
@@ -41490,7 +41490,7 @@
       "value": 66149850,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "37024": {
       "symbol": "37024",
@@ -41504,7 +41504,7 @@
       "value": 39272600,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "37075": {
       "symbol": "37075",
@@ -41518,7 +41518,7 @@
       "value": 16000000,
       "tradeDate": "2026-12-18",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "37151": {
       "symbol": "37151",
@@ -41532,7 +41532,7 @@
       "value": 1000500,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "37152": {
       "symbol": "37152",
@@ -41546,7 +41546,7 @@
       "value": 117900,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "41135": {
       "symbol": "41135",
@@ -41574,7 +41574,7 @@
       "value": 86000,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "41236": {
       "symbol": "41236",
@@ -41588,7 +41588,7 @@
       "value": 309000,
       "tradeDate": "2026-12-21",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "41237": {
       "symbol": "41237",
@@ -41602,7 +41602,7 @@
       "value": 2810900,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "41238": {
       "symbol": "41238",
@@ -41616,7 +41616,7 @@
       "value": 1419100,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "41239": {
       "symbol": "41239",
@@ -41630,7 +41630,7 @@
       "value": 442900,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "41295": {
       "symbol": "41295",
@@ -41644,7 +41644,7 @@
       "value": 862400,
       "tradeDate": "2026-12-23",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "41372": {
       "symbol": "41372",
@@ -41672,7 +41672,7 @@
       "value": 201000,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "41684": {
       "symbol": "41684",
@@ -41686,7 +41686,7 @@
       "value": 3365650,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "41903": {
       "symbol": "41903",
@@ -41714,7 +41714,7 @@
       "value": 98750,
       "tradeDate": "2026-12-16",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "41981": {
       "symbol": "41981",
@@ -41728,7 +41728,7 @@
       "value": 525000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "44163": {
       "symbol": "44163",
@@ -41756,7 +41756,7 @@
       "value": 93200,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "44391": {
       "symbol": "44391",
@@ -41770,7 +41770,7 @@
       "value": 203100,
       "tradeDate": "2026-12-24",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "44421": {
       "symbol": "44421",
@@ -41798,7 +41798,7 @@
       "value": 764000,
       "tradeDate": "2026-12-15",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "45102": {
       "symbol": "45102",
@@ -41812,7 +41812,7 @@
       "value": 2011600,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "45403": {
       "symbol": "45403",
@@ -41826,7 +41826,7 @@
       "value": 25842900,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "45415": {
       "symbol": "45415",
@@ -41840,7 +41840,7 @@
       "value": 6562050,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "45416": {
       "symbol": "45416",
@@ -41854,7 +41854,7 @@
       "value": 25604000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "45491": {
       "symbol": "45491",
@@ -41868,7 +41868,7 @@
       "value": 490000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "45554": {
       "symbol": "45554",
@@ -41882,7 +41882,7 @@
       "value": 113800,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "45563": {
       "symbol": "45563",
@@ -41896,7 +41896,7 @@
       "value": 34304550,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "45581": {
       "symbol": "45581",
@@ -41938,7 +41938,7 @@
       "value": 97600,
       "tradeDate": "2026-12-24",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "45811": {
       "symbol": "45811",
@@ -41952,7 +41952,7 @@
       "value": 1648850,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "47148": {
       "symbol": "47148",
@@ -41966,7 +41966,7 @@
       "value": 318000,
       "tradeDate": "2026-12-03",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "47223": {
       "symbol": "47223",
@@ -41980,7 +41980,7 @@
       "value": 214000,
       "tradeDate": "2026-12-24",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "47224": {
       "symbol": "47224",
@@ -41994,7 +41994,7 @@
       "value": 2752000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "47394": {
       "symbol": "47394",
@@ -42008,7 +42008,7 @@
       "value": 354850,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "47491": {
       "symbol": "47491",
@@ -42022,7 +42022,7 @@
       "value": 14122000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "47602": {
       "symbol": "47602",
@@ -42036,7 +42036,7 @@
       "value": 140000,
       "tradeDate": "2026-12-01",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "47642": {
       "symbol": "47642",
@@ -42050,7 +42050,7 @@
       "value": 475900,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "47721": {
       "symbol": "47721",
@@ -42064,7 +42064,7 @@
       "value": 94000,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "49067": {
       "symbol": "49067",
@@ -42078,7 +42078,7 @@
       "value": 15938400,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "49166": {
       "symbol": "49166",
@@ -42092,7 +42092,7 @@
       "value": 15539000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "49231": {
       "symbol": "49231",
@@ -42120,7 +42120,7 @@
       "value": 116000,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "49675": {
       "symbol": "49675",
@@ -42134,7 +42134,7 @@
       "value": 1588100,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "49731": {
       "symbol": "49731",
@@ -42148,7 +42148,7 @@
       "value": 926000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "49793": {
       "symbol": "49793",
@@ -42162,7 +42162,7 @@
       "value": 1738000,
       "tradeDate": "2026-12-22",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "49794": {
       "symbol": "49794",
@@ -42176,7 +42176,7 @@
       "value": 133400,
       "tradeDate": "2026-12-14",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "52011": {
       "symbol": "52011",
@@ -42190,7 +42190,7 @@
       "value": 310500,
       "tradeDate": "2026-12-09",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "52121": {
       "symbol": "52121",
@@ -42204,7 +42204,7 @@
       "value": 21042600,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "52441": {
       "symbol": "52441",
@@ -42218,7 +42218,7 @@
       "value": 956550,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "52452": {
       "symbol": "52452",
@@ -42232,7 +42232,7 @@
       "value": 995000,
       "tradeDate": "2026-12-15",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "52635": {
       "symbol": "52635",
@@ -42246,7 +42246,7 @@
       "value": 212000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "52844": {
       "symbol": "52844",
@@ -42260,7 +42260,7 @@
       "value": 499350,
       "tradeDate": "2026-12-10",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "52845": {
       "symbol": "52845",
@@ -42274,7 +42274,7 @@
       "value": 100000,
       "tradeDate": "2026-12-09",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "52892": {
       "symbol": "52892",
@@ -42288,7 +42288,7 @@
       "value": 3068900,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "52912": {
       "symbol": "52912",
@@ -42302,7 +42302,7 @@
       "value": 835250,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "53096": {
       "symbol": "53096",
@@ -42316,7 +42316,7 @@
       "value": 8614250,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "53097": {
       "symbol": "53097",
@@ -42330,7 +42330,7 @@
       "value": 110950,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "53211": {
       "symbol": "53211",
@@ -42358,7 +42358,7 @@
       "value": 1690250,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "53887": {
       "symbol": "53887",
@@ -42372,7 +42372,7 @@
       "value": 4269650,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "54391": {
       "symbol": "54391",
@@ -42386,7 +42386,7 @@
       "value": 2938500,
       "tradeDate": "2026-12-16",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "54501": {
       "symbol": "54501",
@@ -42400,7 +42400,7 @@
       "value": 1145000,
       "tradeDate": "2026-12-08",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "54573": {
       "symbol": "54573",
@@ -42414,7 +42414,7 @@
       "value": 98800,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "55344": {
       "symbol": "55344",
@@ -42428,7 +42428,7 @@
       "value": 2450000,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "55362": {
       "symbol": "55362",
@@ -42442,7 +42442,7 @@
       "value": 206000,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "55363": {
       "symbol": "55363",
@@ -42456,7 +42456,7 @@
       "value": 932600,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "56087": {
       "symbol": "56087",
@@ -42470,7 +42470,7 @@
       "value": 1143950,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "61011": {
       "symbol": "61011",
@@ -42484,7 +42484,7 @@
       "value": 212050,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "61012": {
       "symbol": "61012",
@@ -42498,7 +42498,7 @@
       "value": 500250,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "61041": {
       "symbol": "61041",
@@ -42512,7 +42512,7 @@
       "value": 105900,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "61112": {
       "symbol": "61112",
@@ -42540,7 +42540,7 @@
       "value": 1950000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "61172": {
       "symbol": "61172",
@@ -42554,7 +42554,7 @@
       "value": 1082100,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "61255": {
       "symbol": "61255",
@@ -42568,7 +42568,7 @@
       "value": 98300,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "61343": {
       "symbol": "61343",
@@ -42582,7 +42582,7 @@
       "value": 1430950,
       "tradeDate": "2026-12-03",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "61506": {
       "symbol": "61506",
@@ -42596,7 +42596,7 @@
       "value": 2314150,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "61565": {
       "symbol": "61565",
@@ -42610,7 +42610,7 @@
       "value": 202800,
       "tradeDate": "2026-12-04",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "61635": {
       "symbol": "61635",
@@ -42638,7 +42638,7 @@
       "value": 2156000,
       "tradeDate": "2026-12-04",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "61777": {
       "symbol": "61777",
@@ -42666,7 +42666,7 @@
       "value": 1186900,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "61828": {
       "symbol": "61828",
@@ -42680,7 +42680,7 @@
       "value": 174000,
       "tradeDate": "2026-12-23",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "61843": {
       "symbol": "61843",
@@ -42694,7 +42694,7 @@
       "value": 501000,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "61876": {
       "symbol": "61876",
@@ -42708,7 +42708,7 @@
       "value": 7144600,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "61894": {
       "symbol": "61894",
@@ -42736,7 +42736,7 @@
       "value": 765000,
       "tradeDate": "2026-12-23",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "61973": {
       "symbol": "61973",
@@ -42750,7 +42750,7 @@
       "value": 938300,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "61993": {
       "symbol": "61993",
@@ -42764,7 +42764,7 @@
       "value": 182000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "61994": {
       "symbol": "61994",
@@ -42778,7 +42778,7 @@
       "value": 11765000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "62194": {
       "symbol": "62194",
@@ -42792,7 +42792,7 @@
       "value": 207000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "622010": {
       "symbol": "622010",
@@ -42806,7 +42806,7 @@
       "value": 297000,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "62236": {
       "symbol": "62236",
@@ -42820,7 +42820,7 @@
       "value": 4917650,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "62433": {
       "symbol": "62433",
@@ -42834,7 +42834,7 @@
       "value": 96650,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "62695": {
       "symbol": "62695",
@@ -42848,7 +42848,7 @@
       "value": 1355200,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "62696": {
       "symbol": "62696",
@@ -42862,7 +42862,7 @@
       "value": 1267700,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "62746": {
       "symbol": "62746",
@@ -42876,7 +42876,7 @@
       "value": 20363350,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "62822": {
       "symbol": "62822",
@@ -42890,7 +42890,7 @@
       "value": 1303450,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "62854": {
       "symbol": "62854",
@@ -42904,7 +42904,7 @@
       "value": 137608500,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "62855": {
       "symbol": "62855",
@@ -42918,7 +42918,7 @@
       "value": 36223800,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "64251": {
       "symbol": "64251",
@@ -42960,7 +42960,7 @@
       "value": 2562900,
       "tradeDate": "2026-12-22",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "64693": {
       "symbol": "64693",
@@ -42988,7 +42988,7 @@
       "value": 918250,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "64725": {
       "symbol": "64725",
@@ -43002,7 +43002,7 @@
       "value": 9578050,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "64774": {
       "symbol": "64774",
@@ -43016,7 +43016,7 @@
       "value": 291900,
       "tradeDate": "2026-12-24",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "64775": {
       "symbol": "64775",
@@ -43030,7 +43030,7 @@
       "value": 773700,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "65096": {
       "symbol": "65096",
@@ -43044,7 +43044,7 @@
       "value": 2818250,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "65101": {
       "symbol": "65101",
@@ -43058,7 +43058,7 @@
       "value": 252200,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "65152": {
       "symbol": "65152",
@@ -43072,7 +43072,7 @@
       "value": 589000,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "65331": {
       "symbol": "65331",
@@ -43086,7 +43086,7 @@
       "value": 768000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "65381": {
       "symbol": "65381",
@@ -43128,7 +43128,7 @@
       "value": 104000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "65463": {
       "symbol": "65463",
@@ -43142,7 +43142,7 @@
       "value": 392000,
       "tradeDate": "2026-12-23",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "65702": {
       "symbol": "65702",
@@ -43156,7 +43156,7 @@
       "value": 1057150,
       "tradeDate": "2026-12-22",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "65761": {
       "symbol": "65761",
@@ -43184,7 +43184,7 @@
       "value": 3900000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "65914": {
       "symbol": "65914",
@@ -43198,7 +43198,7 @@
       "value": 674350,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "65971": {
       "symbol": "65971",
@@ -43212,7 +43212,7 @@
       "value": 172650,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "66034": {
       "symbol": "66034",
@@ -43226,7 +43226,7 @@
       "value": 2500000,
       "tradeDate": "2026-12-23",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "66292": {
       "symbol": "66292",
@@ -43268,7 +43268,7 @@
       "value": 110000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "66642": {
       "symbol": "66642",
@@ -43282,7 +43282,7 @@
       "value": 1352000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "66702": {
       "symbol": "66702",
@@ -43296,7 +43296,7 @@
       "value": 1161100,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "66801": {
       "symbol": "66801",
@@ -43310,7 +43310,7 @@
       "value": 96800,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "66831": {
       "symbol": "66831",
@@ -43324,7 +43324,7 @@
       "value": 1135400,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "66931": {
       "symbol": "66931",
@@ -43338,7 +43338,7 @@
       "value": 98000,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "67062": {
       "symbol": "67062",
@@ -43352,7 +43352,7 @@
       "value": 10489050,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "67531": {
       "symbol": "67531",
@@ -43366,7 +43366,7 @@
       "value": 3050500,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "67681": {
       "symbol": "67681",
@@ -43380,7 +43380,7 @@
       "value": 96700,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "67711": {
       "symbol": "67711",
@@ -43394,7 +43394,7 @@
       "value": 204400,
       "tradeDate": "2026-12-04",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "67962": {
       "symbol": "67962",
@@ -43408,7 +43408,7 @@
       "value": 752000,
       "tradeDate": "2026-12-24",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "68032": {
       "symbol": "68032",
@@ -43422,7 +43422,7 @@
       "value": 521150,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "68211": {
       "symbol": "68211",
@@ -43464,7 +43464,7 @@
       "value": 4466250,
       "tradeDate": "2026-12-28",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "68401": {
       "symbol": "68401",
@@ -43478,7 +43478,7 @@
       "value": 302650,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "68431": {
       "symbol": "68431",
@@ -43492,7 +43492,7 @@
       "value": 291800,
       "tradeDate": "2026-12-14",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "68461": {
       "symbol": "68461",
@@ -43506,7 +43506,7 @@
       "value": 281950,
       "tradeDate": "2026-12-24",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "68462": {
       "symbol": "68462",
@@ -43520,7 +43520,7 @@
       "value": 93450,
       "tradeDate": "2026-12-24",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "68541": {
       "symbol": "68541",
@@ -43534,7 +43534,7 @@
       "value": 505000,
       "tradeDate": "2026-12-23",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "68621": {
       "symbol": "68621",
@@ -43548,7 +43548,7 @@
       "value": 368000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "68631": {
       "symbol": "68631",
@@ -43562,7 +43562,7 @@
       "value": 485500,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "68692": {
       "symbol": "68692",
@@ -43576,7 +43576,7 @@
       "value": 104300,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "68701": {
       "symbol": "68701",
@@ -43590,7 +43590,7 @@
       "value": 15485000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "68702": {
       "symbol": "68702",
@@ -43604,7 +43604,7 @@
       "value": 2614000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "68732": {
       "symbol": "68732",
@@ -43618,7 +43618,7 @@
       "value": 46603200,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "68741": {
       "symbol": "68741",
@@ -43632,7 +43632,7 @@
       "value": 105050,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "68901": {
       "symbol": "68901",
@@ -43646,7 +43646,7 @@
       "value": 1046150,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "68902": {
       "symbol": "68902",
@@ -43660,7 +43660,7 @@
       "value": 610250,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "68941": {
       "symbol": "68941",
@@ -43674,7 +43674,7 @@
       "value": 134000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "69031": {
       "symbol": "69031",
@@ -43688,7 +43688,7 @@
       "value": 2704800,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "69032": {
       "symbol": "69032",
@@ -43702,7 +43702,7 @@
       "value": 9724500,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "69041": {
       "symbol": "69041",
@@ -43716,7 +43716,7 @@
       "value": 982250,
       "tradeDate": "2026-12-28",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "69131": {
       "symbol": "69131",
@@ -43730,7 +43730,7 @@
       "value": 224000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "69571": {
       "symbol": "69571",
@@ -43744,7 +43744,7 @@
       "value": 6350000,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "69821": {
       "symbol": "69821",
@@ -43758,7 +43758,7 @@
       "value": 97800,
       "tradeDate": "2026-12-28",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "69822": {
       "symbol": "69822",
@@ -43772,7 +43772,7 @@
       "value": 479000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "74022": {
       "symbol": "74022",
@@ -43800,7 +43800,7 @@
       "value": 140000,
       "tradeDate": "2026-12-08",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "75562": {
       "symbol": "75562",
@@ -43828,7 +43828,7 @@
       "value": 383600,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "76311": {
       "symbol": "76311",
@@ -43842,7 +43842,7 @@
       "value": 5240650,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "77111": {
       "symbol": "77111",
@@ -43856,7 +43856,7 @@
       "value": 10826500,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "77131": {
       "symbol": "77131",
@@ -43870,7 +43870,7 @@
       "value": 407700,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "77381": {
       "symbol": "77381",
@@ -43884,7 +43884,7 @@
       "value": 293400,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "77431": {
       "symbol": "77431",
@@ -43898,7 +43898,7 @@
       "value": 1062750,
       "tradeDate": "2026-12-21",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "80212": {
       "symbol": "80212",
@@ -43912,7 +43912,7 @@
       "value": 252000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "80213": {
       "symbol": "80213",
@@ -43926,7 +43926,7 @@
       "value": 1622700,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "80282": {
       "symbol": "80282",
@@ -43940,7 +43940,7 @@
       "value": 570000,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "80426": {
       "symbol": "80426",
@@ -43954,7 +43954,7 @@
       "value": 743500,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "80506": {
       "symbol": "80506",
@@ -43968,7 +43968,7 @@
       "value": 4753150,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "80541": {
       "symbol": "80541",
@@ -43982,7 +43982,7 @@
       "value": 100000,
       "tradeDate": "2026-12-22",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "80746": {
       "symbol": "80746",
@@ -43996,7 +43996,7 @@
       "value": 106000,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "80872": {
       "symbol": "80872",
@@ -44010,7 +44010,7 @@
       "value": 591600,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "80924": {
       "symbol": "80924",
@@ -44038,7 +44038,7 @@
       "value": 273000,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "80963": {
       "symbol": "80963",
@@ -44052,7 +44052,7 @@
       "value": 88950,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "81042": {
       "symbol": "81042",
@@ -44094,7 +44094,7 @@
       "value": 4050150,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "811211": {
       "symbol": "811211",
@@ -44108,7 +44108,7 @@
       "value": 8572000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "81473": {
       "symbol": "81473",
@@ -44136,7 +44136,7 @@
       "value": 1566800,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "81552": {
       "symbol": "81552",
@@ -44150,7 +44150,7 @@
       "value": 5877000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "81553": {
       "symbol": "81553",
@@ -44164,7 +44164,7 @@
       "value": 197350,
       "tradeDate": "2026-12-29",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "81714": {
       "symbol": "81714",
@@ -44192,7 +44192,7 @@
       "value": 183000,
       "tradeDate": "2026-12-28",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "82102": {
       "symbol": "82102",
@@ -44206,7 +44206,7 @@
       "value": 100100,
       "tradeDate": "2026-12-24",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "82103": {
       "symbol": "82103",
@@ -44220,7 +44220,7 @@
       "value": 404000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "82221": {
       "symbol": "82221",
@@ -44234,7 +44234,7 @@
       "value": 25459350,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "82711": {
       "symbol": "82711",
@@ -44248,7 +44248,7 @@
       "value": 2378850,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "82993": {
       "symbol": "82993",
@@ -44262,7 +44262,7 @@
       "value": 18065300,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "83742": {
       "symbol": "83742",
@@ -44276,7 +44276,7 @@
       "value": 1073300,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "84041": {
       "symbol": "84041",
@@ -44290,7 +44290,7 @@
       "value": 481500,
       "tradeDate": "2026-12-28",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "84113": {
       "symbol": "84113",
@@ -44304,7 +44304,7 @@
       "value": 98000,
       "tradeDate": "2026-12-24",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "84223": {
       "symbol": "84223",
@@ -44318,7 +44318,7 @@
       "value": 1832300,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "84312": {
       "symbol": "84312",
@@ -44332,7 +44332,7 @@
       "value": 467750,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "84332": {
       "symbol": "84332",
@@ -44374,7 +44374,7 @@
       "value": 91000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "84423": {
       "symbol": "84423",
@@ -44388,7 +44388,7 @@
       "value": 2195950,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "84424": {
       "symbol": "84424",
@@ -44402,7 +44402,7 @@
       "value": 2835500,
       "tradeDate": "2026-12-24",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "84624": {
       "symbol": "84624",
@@ -44416,7 +44416,7 @@
       "value": 110000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "84672": {
       "symbol": "84672",
@@ -44430,7 +44430,7 @@
       "value": 100200,
       "tradeDate": "2026-12-23",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "84673": {
       "symbol": "84673",
@@ -44444,7 +44444,7 @@
       "value": 97500,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "84762": {
       "symbol": "84762",
@@ -44458,7 +44458,7 @@
       "value": 279050,
       "tradeDate": "2026-12-11",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "84781": {
       "symbol": "84781",
@@ -44472,7 +44472,7 @@
       "value": 2955000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "84891": {
       "symbol": "84891",
@@ -44486,7 +44486,7 @@
       "value": 97000,
       "tradeDate": "2026-12-11",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "89277": {
       "symbol": "89277",
@@ -44514,7 +44514,7 @@
       "value": 96100,
       "tradeDate": "2026-12-21",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "89365": {
       "symbol": "89365",
@@ -44528,7 +44528,7 @@
       "value": 506000,
       "tradeDate": "2026-12-30",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "89366": {
       "symbol": "89366",
@@ -44542,7 +44542,7 @@
       "value": 94000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "89965": {
       "symbol": "89965",
@@ -44556,7 +44556,7 @@
       "value": 339950,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "89966": {
       "symbol": "89966",
@@ -44570,7 +44570,7 @@
       "value": 3450350,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "98026": {
       "symbol": "98026",
@@ -44584,7 +44584,7 @@
       "value": 1000000,
       "tradeDate": "2026-12-24",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "99063": {
       "symbol": "99063",
@@ -44598,7 +44598,7 @@
       "value": 2231850,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "99332": {
       "symbol": "99332",
@@ -44612,7 +44612,7 @@
       "value": 44828300,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "99392": {
       "symbol": "99392",
@@ -44626,7 +44626,7 @@
       "value": 1050000,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "99412": {
       "symbol": "99412",
@@ -44640,7 +44640,7 @@
       "value": 90550,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "99587": {
       "symbol": "99587",
@@ -44654,7 +44654,7 @@
       "value": 6965000,
       "tradeDate": "2026-12-28",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     },
     "99588": {
       "symbol": "99588",
@@ -44682,7 +44682,7 @@
       "value": 5282100,
       "tradeDate": "2026-12-31",
       "source": "TPEx-CB",
-      "status": "fresh"
+      "status": "previous"
     }
   },
   "errors": []
