@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T16:01:02+00:00",
+  "generatedAt": "2027-01-01T18:56:52+00:00",
   "tradeDate": "2026-12-31",
   "markets": {
     "TWSE": {
@@ -10,8 +10,8 @@
       "recordCount": 1406,
       "attemptCount": 1,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2027-01-01T16:01:02+00:00",
-      "lastSuccessAt": "2027-01-01T16:01:02+00:00",
+      "lastAttemptAt": "2027-01-01T18:56:52+00:00",
+      "lastSuccessAt": "2027-01-01T18:56:52+00:00",
       "error": null
     },
     "TPEx": {
@@ -22,8 +22,8 @@
       "recordCount": 1028,
       "attemptCount": 1,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2027-01-01T16:01:02+00:00",
-      "lastSuccessAt": "2027-01-01T16:01:02+00:00",
+      "lastAttemptAt": "2027-01-01T18:56:52+00:00",
+      "lastSuccessAt": "2027-01-01T18:56:52+00:00",
       "error": null
     },
     "ESB": {
@@ -34,21 +34,21 @@
       "recordCount": 374,
       "attemptCount": 1,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2027-01-01T16:01:02+00:00",
-      "lastSuccessAt": "2027-01-01T16:01:02+00:00",
+      "lastAttemptAt": "2027-01-01T18:56:52+00:00",
+      "lastSuccessAt": "2027-01-01T18:56:52+00:00",
       "error": null
     },
     "CB": {
-      "status": "stale",
-      "fetchStatus": "failed",
+      "status": "success",
+      "fetchStatus": "success",
       "dataStatus": "fresh",
       "tradeDate": "2026-12-31",
       "recordCount": 380,
       "attemptCount": 1,
       "consecutiveFetchFailures": 0,
-      "lastAttemptAt": "2027-01-01T16:01:02+00:00",
-      "lastSuccessAt": "2027-01-01T16:01:02+00:00",
-      "error": "2 檔行情請求失敗：30811, 31882"
+      "lastAttemptAt": "2027-01-01T18:56:52+00:00",
+      "lastSuccessAt": "2027-01-01T18:56:52+00:00",
+      "error": null
     }
   },
   "symbols": {
@@ -44685,10 +44685,5 @@
       "status": "previous"
     }
   },
-  "errors": [
-    {
-      "market": "CB",
-      "message": "2 檔行情請求失敗：30811, 31882"
-    }
-  ]
+  "errors": []
 }
