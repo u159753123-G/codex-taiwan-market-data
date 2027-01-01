@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T18:56:04+00:00",
+  "generatedAt": "2027-01-01T16:07:48+00:00",
   "ticker": "IX0001",
   "name": "發行量加權股價指數",
   "source": "TWSE",
-  "status": "fresh",
+  "status": "stale",
   "latest": {
     "date": "2026-12-31",
     "open": 38903.94,
@@ -1693,5 +1693,7 @@
       "close": 38835.27
     }
   ],
-  "errors": []
+  "errors": [
+    "2027-01: TAIEX 歷史資料格式錯誤: 很抱歉，沒有符合條件的資料!"
+  ]
 }
